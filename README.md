@@ -6,6 +6,8 @@ The full report, with every table: [HEAD_TO_HEAD_REPORT.pdf](HEAD_TO_HEAD_REPORT
 
 DOI of this release (v1.0): [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## Findings (every number with its base)
 
 - 75 of 359 scored head to head answers declared a single winner (20.9 percent, 95 percent interval 17.0 to 25.4). The most common verdict was both, a pick for each of two buyer types: 271 of 359.
@@ -41,7 +43,7 @@ The deposit records answers observed on 22 and 23 September 2026 under method v1
 
 ## Dispute route
 
-The Index's own policy: any named vendor may ask for one same-configuration re-run per release at no charge, and both results are published. Write to index@broadcastwell.com.
+The Index's own policy: any named vendor may ask for one same-configuration re-run per release at no charge, and both results are published. Write to hello@broadcastwell.com.
 
 ## Files
 
