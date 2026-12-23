@@ -6,7 +6,7 @@ The full report, with every table: [HEAD_TO_HEAD_REPORT.pdf](HEAD_TO_HEAD_REPORT
 
 DOI of this release (v1.0): [10.5281/zenodo.23202939](https://doi.org/10.5281/zenodo.23202939).
 
-Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
 ## Findings (every number with its base)
 
